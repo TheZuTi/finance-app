@@ -1,0 +1,21 @@
+// Демо-дані, щоб при першому запуску додаток не був порожнім
+export const demoTransactions = [
+  { id: "1", type: "income", amount: 12000, category: "Зарплата", date: "2026-10-05", comment: "Зарплата за вересень" },
+  { id: "2", type: "income", amount: 2100, category: "Стипендія", date: "2026-10-10", comment: "" },
+  { id: "3", type: "expense", amount: 1850, category: "Продукти", date: "2026-10-07", comment: "АТБ" },
+  { id: "4", type: "expense", amount: 400, category: "Транспорт", date: "2026-10-08", comment: "Проїзний" },
+  { id: "5", type: "expense", amount: 1600, category: "Комунальні послуги", date: "2026-10-15", comment: "Світло, газ" },
+  { id: "6", type: "expense", amount: 650, category: "Розваги", date: "2026-10-20", comment: "Кіно" },
+  { id: "7", type: "expense", amount: 250, category: "Зв'язок та інтернет", date: "2026-10-25", comment: "" },
+  { id: "8", type: "income", amount: 12000, category: "Зарплата", date: "2026-11-05", comment: "Зарплата за жовтень" },
+  { id: "9", type: "income", amount: 2100, category: "Стипендія", date: "2026-11-10", comment: "" },
+  { id: "10", type: "income", amount: 1500, category: "Підробіток", date: "2026-11-14", comment: "Верстка лендінгу" },
+  { id: "11", type: "expense", amount: 2300, category: "Продукти", date: "2026-11-06", comment: "" },
+  { id: "12", type: "expense", amount: 2800, category: "Одяг", date: "2026-11-12", comment: "Куртка" },
+  { id: "13", type: "expense", amount: 1750, category: "Комунальні послуги", date: "2026-11-15", comment: "" },
+  { id: "14", type: "expense", amount: 520, category: "Здоров'я", date: "2026-11-18", comment: "Аптека" },
+  { id: "15", type: "expense", amount: 400, category: "Транспорт", date: "2026-11-02", comment: "Проїзний" },
+  { id: "16", type: "income", amount: 12500, category: "Зарплата", date: "2026-12-05", comment: "Зарплата за листопад" },
+  { id: "17", type: "expense", amount: 1200, category: "Продукти", date: "2026-12-03", comment: "" },
+  { id: "18", type: "expense", amount: 900, category: "Розваги", date: "2026-12-06", comment: "Концерт" },
+];
