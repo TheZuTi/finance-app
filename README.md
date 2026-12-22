@@ -9,7 +9,7 @@ SPA на React + Redux Toolkit: додавання доходів і витра�
 ## Запуск
 
     npm install
-    npm run dev       # http://localhost:5173
+    npm run dev       # http://localhost:5173/finance-app/
 
 ## Збірка
 
@@ -18,5 +18,9 @@ SPA на React + Redux Toolkit: додавання доходів і витра�
 ## Технології
 React 19, Redux Toolkit, React Router, Chart.js + react-chartjs-2, Vite.
 
-Для Netlify: команда збірки `npm run build`, папка публікації `dist`
-(файл `public/_redirects` потрібен, щоб працювали прямі посилання на сторінки).
+## Сайт
+
+https://thezuti.github.io/finance-app/
+
+Після кожного push у гілку main GitHub Actions збирає проєкт і публікує його на GitHub Pages.
+Копія index.html з назвою 404.html потрібна, щоб працювали прямі посилання на сторінки.
